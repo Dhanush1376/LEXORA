@@ -1,0 +1,12 @@
+# Backend
+backend/venv/
+backend/__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
+
+# Environment Variables
+.env
+.env.local
